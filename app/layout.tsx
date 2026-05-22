@@ -2,22 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vaidyaraj Ayurveda | Panchkarma Center | Kerala Ayurveda Treatment | Ahmedabad",
-  description:
-    "Authentic Kerala Ayurveda & Panchkarma treatments. BAMS qualified Vaidya. 7-day, 14-day & 21-day packages. NRI consultations available. Heal naturally.",
-  keywords:
-    "ayurveda center Ahmedabad, panchkarma treatment Gujarat, Kerala ayurveda India, shirodhara treatment, abhyanga massage, ayurveda doctor near me, NRI ayurveda consultation",
-  openGraph: {
-    title: "Vaidyaraj Ayurveda | Panchkarma Center | Kerala Ayurveda Treatment | Ahmedabad",
-    description:
-      "Authentic Kerala Ayurveda & Panchkarma treatments. BAMS qualified Vaidya. 7-day, 14-day & 21-day packages. NRI consultations available.",
-    locale: "en_IN",
-    type: "website",
-  },
-  other: {
-    "geo.region": "IN-GJ",
-    "geo.placename": "Ahmedabad, Gujarat, India",
-  },
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
 export default function RootLayout({
@@ -26,8 +12,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-IN">
-      <body className="min-h-screen antialiased">{children}</body>
+    <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
